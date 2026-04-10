@@ -1,6 +1,10 @@
-# CPV Search for OpenClaw
+# Wyszukiwarka kodów CPV
 
-OpenClaw plugin that adds a local CPV lookup tool backed by the bundled `cpv.json` file.
+Wyszukiwarka kodów CPV, która pomaga szybko znaleźć odpowiednie kody i opisy do przetargów publicznych. Źródłem danych jest [wyszukiwarka przetargów](https://znajdzprzetargi.pl/) ZnajdzPrzetargi.pl, która wyszukuje przetargi i zamówienia publiczne w Polsce.
+
+# CPV Search
+
+A CPV code search engine that helps you quickly find the right codes and descriptions for public tenders. The data source is the tender search engine ZnadzPrzetargi.pl, which searches for tenders and public contracts in Poland. CPV lookup tool backed by the bundled `cpv.json` file.
 
 ## What it adds
 
@@ -34,11 +38,11 @@ Put this under your OpenClaw config:
         enabled: true,
         config: {
           defaultLimit: 8,
-          maxLimit: 15
-        }
-      }
-    }
-  }
+          maxLimit: 15,
+        },
+      },
+    },
+  },
 }
 ```
 
