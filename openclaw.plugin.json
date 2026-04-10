@@ -1,0 +1,25 @@
+{
+  "id": "cpv-search",
+  "name": "Wyszukiwarka CPV",
+  "description": "Wyszukiwarka kodów CPV dla polskich przetargów publicznych",
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "defaultLimit": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 20,
+        "default": 8,
+        "description": "Domyślna liczba wyników zwracanych, gdy limit nie jest podany."
+      },
+      "maxLimit": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 50,
+        "default": 15,
+        "description": "Maksymalna liczba wyników zwracanych przez narzędzie lub polecenie."
+      }
+    }
+  }
+}
